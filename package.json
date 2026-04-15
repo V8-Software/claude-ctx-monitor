@@ -1,0 +1,48 @@
+{
+  "name": "claude-ctx-monitor",
+  "displayName": "Claude Context Monitor",
+  "description": "Shows Claude Code model, context window fill %, and rate limit bars in the VS Code status bar. Patches Claude Code extension for session tracking.",
+  "version": "0.3.0",
+  "publisher": "V8-Software",
+  "icon": "resources/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/V8-Software/claude-ctx-monitor"
+  },
+  "engines": { "vscode": "^1.60.0" },
+  "categories": ["Other"],
+  "keywords": ["claude", "claude-code", "context", "monitor", "status-bar", "rate-limit"],
+  "activationEvents": ["onStartupFinished"],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "claudeCtxMonitor.applyPatch",
+        "title": "Claude Context Monitor: Apply Session-Tracking Patch"
+      }
+    ],
+    "icons": {
+      "claude-clawd": {
+        "description": "Claude Code mascot",
+        "default": {
+          "fontPath": "./resources/clawd-font.woff",
+          "fontCharacter": "\uE001"
+        }
+      },
+      "bar-on": {
+        "description": "Progress bar filled segment",
+        "default": {
+          "fontPath": "./resources/bar-font.woff",
+          "fontCharacter": "\uE010"
+        }
+      },
+      "bar-off": {
+        "description": "Progress bar empty segment",
+        "default": {
+          "fontPath": "./resources/bar-font.woff",
+          "fontCharacter": "\uE011"
+        }
+      }
+    }
+  }
+}
